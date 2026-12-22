@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.mohammednady1234m_png.twa",
+    "sha256_cert_fingerprints": ["4E:46:8B:81:2D:C9:E1:EB:36:55:69:D5:20:7B:98:79:34:A2:AE:E7:7C:5F:D3:07:5A:22:2A:73:3F:E4:51:CC"]
+  }
+}]
